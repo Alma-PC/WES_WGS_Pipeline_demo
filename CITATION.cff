@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this demo, please cite it as below."
+title: "WES/WGS Pipeline Demo: FASTQ to annotated variants"
+type: software
+authors:
+  - family-names: "Poceros-Coba"
+    given-names: "Alma A."
+    orcid: "https://orcid.org/0009-0008-6360-0325"
+repository-code: "https://github.com/Alma-PC/WES_WGS_Pipeline_demo"
+url: "https://alma-pc.github.io/articles/fastq-to-integrated-variant-data/"
+license: MIT
+date-released: "2026-11-18"
+keywords:
+  - snakemake
+  - variant-calling
+  - gatk
+  - ensembl-vep
+  - reproducibility

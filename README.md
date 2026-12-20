@@ -6,7 +6,11 @@
 
 A small, reproducible **germline short-variant workflow** built with Snakemake. It runs from raw
 paired-end FASTQ files to a VEP-annotated variant table and integrates that table with sample
-metadata in a Python notebook. It uses public data only and runs on a laptop in under 30 minutes.
+metadata in a Python notebook. It uses public data only and runs on a laptop in about 15 minutes.
+
+**Companion article:** [From FASTQ to Integrated Variant Data: A Reproducible WES/WGS Workflow](https://alma-pc.github.io/articles/fastq-to-integrated-variant-data/)
+explains the full workflow and the checks behind data integration. This repository is a personal
+portfolio project built on public data; it is not lab or production work.
 
 > [!IMPORTANT]
 > **This is a technical demonstration.** It processes a 500 kb window of chromosome 20 from a
@@ -261,6 +265,12 @@ Full details, the exact subsetting procedure and citations are in [docs/DATA_SOU
 This repository is a portfolio demo of workflow engineering. It processes a tiny subset of one
 publicly available reference genome and draws **no** biological, clinical or population-level
 conclusions. The metadata are synthetic.
+
+## Citation
+
+If this demo is useful to you, please cite it with the metadata in [`CITATION.cff`](CITATION.cff)
+(GitHub shows a "Cite this repository" button), and cite the data and tools listed in
+[docs/DATA_SOURCES.md](docs/DATA_SOURCES.md).
 
 ## License
 
